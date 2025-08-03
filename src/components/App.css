@@ -1,0 +1,9 @@
+.ht-vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+  }
+  .ht-bold {
+    font-weight: bold !important;
+  }
+  
